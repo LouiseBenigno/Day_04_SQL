@@ -17,4 +17,4 @@ can download it from the course LMS.
 - queries/products_queries.sql — 10 queries on the products table
 
 ## Tools
-VS Code + SQLTools extension + SQLTools SQLite driver
+VS Code + SQLTools extension + SQLTools SQLite driver 
