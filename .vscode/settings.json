@@ -6,6 +6,12 @@
             "driver": "SQLite",
             "database": "${workspaceFolder:Day_04 Sql}/Day04_practice (1).db",
             "name": "employee"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "hospital",
+            "database": "${workspaceFolder:Day_04 Sql}/hospital_databse.db"
         }
     ]
 }
